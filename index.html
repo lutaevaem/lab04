@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебная страница Екатерины Лутаевой, прикладная информатика, АлтГУ.">
+  <title>Екатерина Лутаева — личная страница</title>
+  <style>
+    :root{color-scheme:light;--ink:#172e35;--muted:#547078;--accent:#0f7566;--line:#d5e5e0;--paper:#f5f8f6;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid #efb75f;outline-offset:4px}header{border-bottom:1px solid var(--line);background:var(--white)}.nav{max-width:1060px;margin:auto;padding:17px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:750;letter-spacing:-.03em}.nav nav{display:flex;gap:20px;font-size:14px;color:var(--muted)}.nav a:hover,.textlink:hover{text-decoration:underline}main{max-width:1060px;margin:auto;padding:60px 24px 70px}.hero{display:grid;grid-template-columns:1.55fr .85fr;gap:42px;align-items:center}h1{font-size:clamp(42px,6.6vw,78px);line-height:1.03;letter-spacing:-.065em;font-weight:720;margin:12px 0 24px}h2{font-size:30px;line-height:1.2;letter-spacing:-.035em;margin:0 0 14px}.eyebrow{font-size:14px;font-weight:700;color:var(--accent);letter-spacing:.04em}.lead{max-width:570px;font-size:19px;color:var(--muted);margin:0 0 28px}.button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:var(--accent);color:white;padding:10px 19px;border-radius:8px;font-weight:650}.button:hover{background:#095a4e}.panel{padding:30px;border-radius:18px;background:var(--white);border:1px solid var(--line)}.university{display:flex;flex-direction:column;align-items:flex-start;gap:12px}.university img{max-width:100%;height:auto;max-height:105px;object-fit:contain;object-position:left}.university p{margin:0;color:var(--muted)}.university strong{font-size:20px}.section{border-top:1px solid var(--line);margin-top:52px;padding-top:36px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}.card{padding:22px;border:1px solid var(--line);border-radius:12px;background:var(--white)}.card h3{margin:0 0 8px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:15px}.textlink{color:var(--accent);font-weight:650}footer{border-top:1px solid var(--line);font-size:14px;color:var(--muted)}.foot{max-width:1060px;margin:auto;padding:18px 24px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}@media(max-width:720px){.hero,.grid{grid-template-columns:1fr}.hero{gap:26px}main{padding-top:36px}.nav{flex-wrap:wrap;gap:8px 20px}.nav nav{gap:14px}.section{margin-top:35px;padding-top:26px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <header><div class="nav"><a class="brand" href="#home">Екатерина Лутаева</a><nav aria-label="Навигация"><a href="#study">Обучение</a><a href="#project">Проект</a><a href="https://github.com/lutaevaem/lab04">GitHub</a></nav></div></header>
+  <main id="home">
+    <section class="hero" aria-labelledby="page-title">
+      <div><p class="eyebrow">Прикладная информатика · АлтГУ</p><h1 id="page-title">Екатерина<br>Лутаева</h1><p class="lead">Изучаю облачные технологии и применение информационных систем для решения практических задач.</p><a class="button" href="#project">Посмотреть учебный проект</a></div>
+      <a class="panel university" href="https://rb.asu.ru" aria-label="Сайт Рубцовского института АлтГУ">
+        <img src="https://rb.asu.ru/public/design/images/logotype/logoRI-2017.png" alt="Логотип Рубцовского института АлтГУ">
+        <strong>Рубцовский институт АлтГУ</strong><p>Образовательная организация</p><span class="textlink">Официальный сайт →</span>
+      </a>
+    </section>
+    <section class="section" id="study"><h2>Обучение</h2><p>Мои направления интереса в прикладной информатике:</p><div class="grid"><article class="card"><h3>Облачные сервисы</h3><p>Хранение данных, доступность и совместная работа.</p></article><article class="card"><h3>Веб-технологии</h3><p>HTML, CSS и адаптивные интерфейсы.</p></article><article class="card"><h3>Системы управления версиями</h3><p>Git, репозитории и организация командной разработки.</p></article></div></section>
+    <section class="section" id="project"><h2>Личный сайт на GitHub Pages</h2><p>Лабораторная работа № 4 по дисциплине «Облачные технологии». Исходный HTML-шаблон переработан: добавлены стили, навигация, семантическая структура и адаптивная раскладка. Ссылка и логотип университета сохранены.</p><a class="textlink" href="https://github.com/lutaevaem/lab04">Исходный код проекта →</a></section>
+  </main>
+  <footer><div class="foot"><span>Екатерина Лутаева · 2026</span><span>Учебная страница · GitHub Pages</span></div></footer>
+</body>
+</html>
